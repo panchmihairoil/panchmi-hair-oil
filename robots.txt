@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://panchmihairoil.github.io/panchmi-hair-oil/sitemap.txt
 Sitemap: https://panchmihairoil.github.io/panchmi-hair-oil/sitemap.xml
